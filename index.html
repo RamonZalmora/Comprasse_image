@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanvas Besar · Studio Clipart</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="image.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="brand" href="./index.html"><span class="logo" aria-hidden="true">↗</span>Kanvas Besar</a><span class="privacy">● &nbsp; Pemrosesan lokal</span></div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">STUDIO CLIPART</div><h1>Upscale gambar,<br><em>per produk.</em></h1><p>Siapkan PNG transparan dan JPG untuk Etsy. Atur hasilnya sekali, lalu proses seluruh antrean.</p></section>
+<section class="settings" aria-labelledby="settings-title">
+<div class="section-head"><div><h2 id="settings-title">Pengaturan ekspor</h2><p>Berlaku saat gambar mulai diproses.</p></div></div>
+<div class="fields">
+<label>Kualitas<select id="quality"><option value="fast">Cepat</option><option value="balanced" selected>Seimbang</option><option value="detail">Detail</option></select></label>
+<label>Model resampling<select id="model"><option value="clipart">Clipart · tepi tajam</option><option value="smooth">Foto · halus</option><option value="pixel">Pixel art · tepi keras</option></select></label>
+<label>Sisi terpanjang<select id="size"><option value="2000">2.000 px</option><option value="3000">3.000 px</option><option value="4000" selected>4.000 px</option><option value="4500">4.500 px</option><option value="5000">5.000 px</option><option value="6000">6.000 px</option></select></label>
+<label>Metadata cetak<select id="dpi"><option value="300">300 DPI</option><option value="">Tanpa pengaturan DPI</option></select></label>
+<label>Format<select id="format"><option value="original">Format asli</option><option value="png">PNG · transparansi</option><option value="jpeg">JPG · latar putih</option></select></label>
+<label>Kompresi<select id="compression"><option value="none">Tanpa kompresi tambahan</option><option value="medium" selected>Sedang</option><option value="extreme">Ekstrem</option></select></label>
+<label>Nama file<select id="naming"><option value="original">Pertahankan nama asli</option><option value="number">Urutkan 1, 2, 3…</option></select></label>
+<label id="prefix-field" hidden>Awalan opsional<input id="prefix" placeholder="Contoh: bunga-"></label>
+</div>
+<p class="hint" id="hint"></p>
+</section>
+<section class="queues" aria-labelledby="queues-title">
+<div class="section-head queue-head"><div><h2 id="queues-title">Antrean produk</h2><p id="stats"></p></div><div class="actions"><button id="clear" class="danger">Hapus semua</button><button id="zip">ZIP semua</button><button id="run" class="primary">Proses semua</button></div></div>
+<p id="notice" role="status"></p><div id="sessions"></div>
+<button id="add" class="add">＋ Tambah sesi produk</button>
+</section>
+</main>
+<footer class="wrap">Kanvas Besar <span>PNG / JPG</span></footer>
+</body>
+</html>
